@@ -1,4 +1,4 @@
-# dotconf
+# myroom
 
 **Minhas customizações minimalistas para ambientes Linux.**                                     <br>
 
