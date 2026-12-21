@@ -1,0 +1,11 @@
+# mkdir -p ~/.local/share/applications
+# nano ~/.local/share/applications/meuapp.desktop
+
+----
+
+[Desktop Entry]
+Name=Meu Aplicativo
+Exec=/caminho/completo/para/o/executavel
+# Icon=/caminho/completo/para/o/icone.png (não necessário para o rofi)
+Terminal=false
+Type=Application
